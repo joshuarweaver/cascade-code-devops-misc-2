@@ -1,0 +1,956 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "cascade-code-devops-misc-2",
+  "owner": {
+    "name": "Josh Weaver",
+    "email": "joshua.r.weaver@gmail.com"
+  },
+  "metadata": {
+    "description": "code_devops — misc (part 2)",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "standardbeagle-agnt",
+      "source": {
+        "source": "github",
+        "repo": "standardbeagle/agn"
+      },
+      "description": "MCP Server for development tooling providing project detection, process management, and reverse proxy with frontend instrumentation.",
+      "category": "code_devops",
+      "tags": [
+        "dev-server",
+        "process-management",
+        "instrumentation",
+        "mcp server",
+        "project detection",
+        "process",
+        "proxy"
+      ]
+    },
+    {
+      "name": "leanentropy-civax-cc-agents",
+      "source": {
+        "source": "github",
+        "repo": "LeanEntropy/civax-cc-agents"
+      },
+      "description": "Claude Code agents and plugins for DevOps automation, Railway deployment, and workflow orchestration.",
+      "category": "code_devops",
+      "tags": [
+        "devops-automation",
+        "deployment-tools",
+        "workflow-orchestration",
+        "devops",
+        "deployment",
+        "railway",
+        "automation",
+        "agents"
+      ]
+    },
+    {
+      "name": "cloudflare-skills-5",
+      "source": {
+        "source": "github",
+        "repo": "cloudflare/skills"
+      },
+      "description": "Build stateful, globally-distributed applications using Cloudflare Durable Objects for real-time coordination and data persistence.",
+      "category": "code_devops",
+      "tags": [
+        "stateful-computing",
+        "distributed-systems",
+        "data-persistence",
+        "durable-objects",
+        "state-management",
+        "distributed",
+        "persistence",
+        "coordination"
+      ]
+    },
+    {
+      "name": "docker-claude-plugins",
+      "source": {
+        "source": "github",
+        "repo": "docker/claude-plugins"
+      },
+      "description": "Official Docker plugins for Claude Code enabling containerization workflows and Docker management integration.",
+      "category": "code_devops",
+      "tags": [
+        "docker-integration",
+        "containerization",
+        "devops",
+        "docker",
+        "containers",
+        "plugins",
+        "official",
+        "integration"
+      ]
+    },
+    {
+      "name": "screenly-playground",
+      "source": {
+        "source": "github",
+        "repo": "Screenly/Playground"
+      },
+      "description": "Recommended framework for creating and deploying Edge Apps with simplified setup and development workflow.",
+      "category": "code_devops",
+      "tags": [
+        "edge-computing",
+        "app-development",
+        "framework",
+        "playground",
+        "deployment",
+        "development"
+      ]
+    },
+    {
+      "name": "djacobsmeyer-claude-skills-engineering",
+      "source": {
+        "source": "github",
+        "repo": "djacobsmeyer/claude-skills-engineerin"
+      },
+      "description": "Engineering-focused Claude Code skills for software development, DevOps, testing, git workflows, and development tools.",
+      "category": "code_devops",
+      "tags": [
+        "devops",
+        "testing-tools",
+        "git-integration",
+        "engineering",
+        "testing",
+        "git",
+        "development"
+      ]
+    },
+    {
+      "name": "v1truv1us-ai-eng-system",
+      "source": {
+        "source": "github",
+        "repo": "v1truv1us/ai-eng-system"
+      },
+      "description": "Curated collection of engineering tools, agents, and workflows. Comprehensive system for AI-assisted software engineering and DevOps.",
+      "category": "code_devops",
+      "tags": [
+        "engineering-tools",
+        "agent-workflows",
+        "devops",
+        "engineering",
+        "tools",
+        "agents",
+        "workflows"
+      ]
+    },
+    {
+      "name": "fortiumpartners-ai-mesh",
+      "source": {
+        "source": "github",
+        "repo": "FortiumPartners/ai-mesh"
+      },
+      "description": "Best practice documentation, prompts, commands, and agent configurations for enterprise-grade Claude Code deployments.",
+      "category": "code_devops",
+      "tags": [
+        "enterprise-framework",
+        "agent-config",
+        "framework",
+        "best-practices",
+        "documentation",
+        "prompts",
+        "enterprise"
+      ]
+    },
+    {
+      "name": "dubuqingfeng-dotfiles",
+      "source": {
+        "source": "github",
+        "repo": "dubuqingfeng/dotfiles"
+      },
+      "description": "Configuration management for macOS and Ubuntu development environments. Streamlines setup and synchronization of shell, editor, and tool configurations across multiple systems.",
+      "category": "code_devops",
+      "tags": [
+        "system-config",
+        "dev-setup",
+        "cross-platform",
+        "dotfiles",
+        "macos",
+        "ubuntu",
+        "configuration",
+        "setup",
+        "shell"
+      ]
+    },
+    {
+      "name": "firebase-firebase-tools",
+      "source": {
+        "source": "github",
+        "repo": "firebase/firebase-tools"
+      },
+      "description": "Official Firebase CLI for managing Firebase projects, deployments, and infrastructure. Essential for Firebase-based development workflows.",
+      "category": "code_devops",
+      "tags": [
+        "firebase-deployment",
+        "cloud-tools",
+        "backend-deployment",
+        "firebase",
+        "cli",
+        "deployment",
+        "cloud-infrastructure",
+        "backend"
+      ]
+    },
+    {
+      "name": "lionfire-core",
+      "source": {
+        "source": "github",
+        "repo": "lionfire/Core"
+      },
+      "description": "Core frameworks for LionFire packages including service hosting, environment management, and CLI utilities.",
+      "category": "code_devops",
+      "tags": [
+        "framework",
+        "infrastructure",
+        "tooling",
+        "service-hosting",
+        "cli"
+      ]
+    },
+    {
+      "name": "garrytan-gstack",
+      "source": {
+        "source": "github",
+        "repo": "garrytan/gstack"
+      },
+      "description": "A full-stack development framework and toolkit for building scalable applications with integrated deployment and infrastructure management.",
+      "category": "code_devops",
+      "tags": [
+        "framework",
+        "devops",
+        "infrastructure",
+        "full-stack",
+        "deployment",
+        "backend"
+      ]
+    },
+    {
+      "name": "gitbutlerapp-claude",
+      "source": {
+        "source": "github",
+        "repo": "gitbutlerapp/claude"
+      },
+      "description": "Claude Code plugin enabling GitButler integration for enhanced Git workflow management and collaboration.",
+      "category": "code_devops",
+      "tags": [
+        "git-integration",
+        "collaboration-tool",
+        "gitbutler",
+        "git",
+        "workflow",
+        "collaboration",
+        "integration"
+      ]
+    },
+    {
+      "name": "amitpatole-claude-genkit-plugin",
+      "source": {
+        "source": "github",
+        "repo": "amitpatole/claude-genkit-plugin"
+      },
+      "description": "Claude Code integration with Firebase Genkit for AI-assisted full-stack development on Google Cloud. Streamlines Genkit project workflows.",
+      "category": "code_devops",
+      "tags": [
+        "firebase",
+        "google-cloud",
+        "genkit",
+        "fullstack",
+        "integration"
+      ]
+    },
+    {
+      "name": "lawless-m-claude-skills-1",
+      "source": {
+        "source": "github",
+        "repo": "lawless-m/claude-skills"
+      },
+      "description": "Manage GPU VRAM sharing across services (Ollama, Whisper, ComfyUI) with OOM retry logic and auto-unload patterns.",
+      "category": "code_devops",
+      "tags": [
+        "infrastructure-optimization",
+        "memory-management",
+        "gpu-computing",
+        "gpu",
+        "vram",
+        "optimization",
+        "infrastructure"
+      ]
+    },
+    {
+      "name": "kungfuai-cvlization",
+      "source": {
+        "source": "github",
+        "repo": "kungfuai/CVlization"
+      },
+      "description": "Execute CVlization computer vision examples on remote GPU infrastructure via SSH with containerization.",
+      "category": "code_devops",
+      "tags": [
+        "ml-ops",
+        "gpu-computing",
+        "containerization",
+        "cvlization",
+        "ssh",
+        "gpu",
+        "remote",
+        "docker",
+        "compute"
+      ]
+    },
+    {
+      "name": "massdriver-cloud-claude-plugins",
+      "source": {
+        "source": "github",
+        "repo": "massdriver-cloud/claude-plugins"
+      },
+      "description": "Claude Code skills for developing and managing Massdriver infrastructure bundles and cloud components.",
+      "category": "code_devops",
+      "tags": [
+        "infrastructure-as-code",
+        "cloud-development",
+        "bundle-management",
+        "massdriver",
+        "infrastructure",
+        "bundles",
+        "cloud",
+        "devops"
+      ]
+    },
+    {
+      "name": "shiiman-claude-code-plugins",
+      "source": {
+        "source": "github",
+        "repo": "shiiman/claude-code-plugins"
+      },
+      "description": "Claude Code plugins for Git, GitHub, Google Workspace, Slack, Go, and Terraform automation supporting development workflows.",
+      "category": "code_devops",
+      "tags": [
+        "workflow-automation",
+        "devops",
+        "integrations",
+        "git",
+        "github",
+        "slack",
+        "terraform",
+        "google-workspace",
+        "automation"
+      ]
+    },
+    {
+      "name": "orban-intent-layer",
+      "source": {
+        "source": "github",
+        "repo": "orban/intent-layer"
+      },
+      "description": "Custom Claude Code CLI skills for Intent Layer setup, configuration, and infrastructure maintenance.",
+      "category": "code_devops",
+      "tags": [
+        "cli-tools",
+        "infrastructure",
+        "configuration",
+        "intent-layer",
+        "setup",
+        "cli"
+      ]
+    },
+    {
+      "name": "aparente-ambient-alerts",
+      "source": {
+        "source": "github",
+        "repo": "aparente/ambient-alerts"
+      },
+      "description": "Claude Code plugin for ambient smart light notifications and status indicators.",
+      "category": "code_devops",
+      "tags": [
+        "iot-integration",
+        "notifications",
+        "ambient-ui",
+        "smart-lights",
+        "alerts",
+        "iot",
+        "ui"
+      ]
+    },
+    {
+      "name": "vanman2024-dev-lifecycle-marketplace",
+      "source": {
+        "source": "github",
+        "repo": "vanman2024/dev-lifecycle-marketplace"
+      },
+      "description": "Tech-agnostic development workflow automation spanning the complete lifecycle from project initialization through deployment.",
+      "category": "code_devops",
+      "tags": [
+        "ci-cd",
+        "automation",
+        "workflow",
+        "devops",
+        "deployment",
+        "lifecycle"
+      ]
+    },
+    {
+      "name": "pluginagentmarketplace-custom-plugin-linux",
+      "source": {
+        "source": "github",
+        "repo": "pluginagentmarketplace/custom-plugin-linux"
+      },
+      "description": "Plugin for Linux system administration, shell command execution, and server operations via AI agents.",
+      "category": "code_devops",
+      "tags": [
+        "system-administration",
+        "linux",
+        "devops",
+        "system-admin",
+        "shell",
+        "cli",
+        "operations"
+      ]
+    },
+    {
+      "name": "nandemo-ya-kecs",
+      "source": {
+        "source": "github",
+        "repo": "nandemo-ya/kecs"
+      },
+      "description": "Reference guide for LocalStack AWS service availability by tier, enabling cost-free local AWS testing.",
+      "category": "code_devops",
+      "tags": [
+        "cloud-local",
+        "aws-testing",
+        "development-tools",
+        "localstack",
+        "aws",
+        "testing",
+        "local",
+        "development"
+      ]
+    },
+    {
+      "name": "alchaincyf-darwin-skill",
+      "source": {
+        "source": "github",
+        "repo": "alchaincyf/darwin-skill"
+      },
+      "description": "Developer skill set for Darwin systems and macOS-specific tooling and automation.",
+      "category": "code_devops",
+      "tags": [
+        "macos-dev",
+        "system-tools",
+        "automation",
+        "darwin",
+        "macos",
+        "system",
+        "tools"
+      ]
+    },
+    {
+      "name": "data-goblin-fabric-cli-plugin",
+      "source": {
+        "source": "github",
+        "repo": "data-goblin/fabric-cli-plugin"
+      },
+      "description": "Claude Code integration for Microsoft Fabric CLI, enabling AI-assisted data and analytics workflows.",
+      "category": "code_devops",
+      "tags": [
+        "fabric-integration",
+        "cli-automation",
+        "data-workflows",
+        "microsoft-fabric",
+        "cli",
+        "data-analytics",
+        "integration",
+        "automation"
+      ]
+    },
+    {
+      "name": "greenstevester-fastlane-skill",
+      "source": {
+        "source": "github",
+        "repo": "greenstevester/fastlane-skill"
+      },
+      "description": "Automates iOS and Android app building, testing, and release workflows. Streamlines CI/CD setup and mobile deployment processes.",
+      "category": "code_devops",
+      "tags": [
+        "mobile-automation",
+        "ci-cd",
+        "release-management",
+        "fastlane",
+        "ios",
+        "android",
+        "automation"
+      ]
+    },
+    {
+      "name": "tw93-claude-health",
+      "source": {
+        "source": "github",
+        "repo": "tw93/claude-health"
+      },
+      "description": "Monitor and analyze Claude API health, performance metrics, and usage patterns. Useful for teams running production AI applications.",
+      "category": "code_devops",
+      "tags": [
+        "api-monitoring",
+        "observability",
+        "performance-tracking",
+        "claude",
+        "monitoring",
+        "health-check",
+        "api-metrics",
+        "performance"
+      ]
+    },
+    {
+      "name": "hyperb1iss-moonrepo-skill",
+      "source": {
+        "source": "github",
+        "repo": "hyperb1iss/moonrepo-skill"
+      },
+      "description": "Agent skills for interacting with Moonrepo and Proto monorepo tooling and package management.",
+      "category": "code_devops",
+      "tags": [
+        "build-automation",
+        "monorepo-management",
+        "monorepo",
+        "moonrepo",
+        "proto",
+        "build-tools"
+      ]
+    },
+    {
+      "name": "aldoborrero-nix-search",
+      "source": {
+        "source": "github",
+        "repo": "aldoborrero/nix-search"
+      },
+      "description": "Skills for searching, managing, and working with Nix packages and NixOS system configurations.",
+      "category": "code_devops",
+      "tags": [
+        "system-admin",
+        "package-management",
+        "nix",
+        "nixos",
+        "linux",
+        "devops"
+      ]
+    },
+    {
+      "name": "nrwl-nx-ai-agents-config-2",
+      "source": {
+        "source": "github",
+        "repo": "nrwl/nx-ai-agents-conf"
+      },
+      "description": "Generate new Nx workspace code and configurations via AI. Scaffold components, services, and libraries automatically.",
+      "category": "code_devops",
+      "tags": [
+        "code-generation",
+        "scaffolding",
+        "monorepo",
+        "nx",
+        "generate",
+        "automation",
+        "codegen"
+      ]
+    },
+    {
+      "name": "o11y-dev-opentelemetry-skill",
+      "source": {
+        "source": "github",
+        "repo": "o11y-dev/opentelemetry-skill"
+      },
+      "description": "Cognitive architecture for AI-assisted observability engineering. Integrates instrumentation, tracing, and monitoring for distributed systems.",
+      "category": "code_devops",
+      "tags": [
+        "observability",
+        "monitoring",
+        "instrumentation",
+        "opentelemetry",
+        "tracing"
+      ]
+    },
+    {
+      "name": "acedergren-oci-agent-skills",
+      "source": {
+        "source": "github",
+        "repo": "acedergren/oci-agent-skills"
+      },
+      "description": "Skills and tools for Oracle Cloud Infrastructure (OCI) agent operations. Enables cloud infrastructure management and monitoring through AI-driven agents.",
+      "category": "code_devops",
+      "tags": [
+        "cloud-infrastructure",
+        "agent-skills",
+        "oci",
+        "oracle",
+        "cloud",
+        "infrastructure",
+        "agent",
+        "operations"
+      ]
+    },
+    {
+      "name": "schmug-karkinos",
+      "source": {
+        "source": "github",
+        "repo": "schmug/karkinos"
+      },
+      "description": "Parallel Claude Code worker orchestration using git worktrees for distributed processing and concurrent task execution.",
+      "category": "code_devops",
+      "tags": [
+        "parallel-processing",
+        "orchestration",
+        "git-integration",
+        "parallel",
+        "workers",
+        "worktrees",
+        "distribution"
+      ]
+    },
+    {
+      "name": "durandom-rhdh-skill",
+      "source": {
+        "source": "github",
+        "repo": "durandom/rhdh-skill"
+      },
+      "description": "Claude Code skill for managing Red Hat Developer Hub plugin lifecycle including deployment and configuration.",
+      "category": "code_devops",
+      "tags": [
+        "plugin-management",
+        "devops",
+        "red-hat",
+        "rhdh",
+        "developer-hub"
+      ]
+    },
+    {
+      "name": "melvynx-aiblueprint",
+      "source": {
+        "source": "github",
+        "repo": "Melvynx/aiblueprin"
+      },
+      "description": "CLI tool for quickly configuring Claude Code project settings and development environments with best-practice templates.",
+      "category": "code_devops",
+      "tags": [
+        "dev-setup",
+        "scaffolding",
+        "configuration-management",
+        "cli",
+        "setup",
+        "configuration",
+        "claude-code",
+        "project-initialization"
+      ]
+    },
+    {
+      "name": "angreal-angreal",
+      "source": {
+        "source": "github",
+        "repo": "angreal/angreal"
+      },
+      "description": "Reusable command and project templating tool with Rust core and Python API. Define automation tasks and scaffold projects from templates that travel with your codebase.",
+      "category": "code_devops",
+      "tags": [
+        "automation",
+        "project-templates",
+        "cli-tool",
+        "task-automation",
+        "templating",
+        "project-scaffolding",
+        "python",
+        "rust"
+      ]
+    },
+    {
+      "name": "railwayapp-railway-skills-1",
+      "source": {
+        "source": "github",
+        "repo": "railwayapp/railway-skills"
+      },
+      "description": "Service management skills for Railway platform. Enables Claude to deploy, configure, and manage services on Railway.",
+      "category": "code_devops",
+      "tags": [
+        "devops",
+        "service-management",
+        "deployment",
+        "railway",
+        "services",
+        "infrastructure",
+        "automation"
+      ]
+    },
+    {
+      "name": "quivrhq-247-claude-code-remote",
+      "source": {
+        "source": "github",
+        "repo": "QuivrHQ/247-claude-code-remote"
+      },
+      "description": "Secure remote access to Claude Code from mobile and desktop via Tailscale with VM provisioning on Fly.io.",
+      "category": "code_devops",
+      "tags": [
+        "remote-dev",
+        "infrastructure",
+        "security",
+        "remote-access",
+        "tailscale",
+        "claude-code",
+        "vm-provisioning",
+        "secure"
+      ]
+    },
+    {
+      "name": "hhopkins95-agent-runtime",
+      "source": {
+        "source": "github",
+        "repo": "hhopkins95/agent-runtime"
+      },
+      "description": "Cloud sandbox service for running CLI agent sessions (Claude Code, Gemini, etc.), enabling scalable agent deployment and execution.",
+      "category": "code_devops",
+      "tags": [
+        "agent-runtime",
+        "cloud-infrastructure",
+        "sandbox-environment",
+        "cloud-sandbox",
+        "cli-agents",
+        "deployment",
+        "scaling"
+      ]
+    },
+    {
+      "name": "speakeasy-api-speakeasy",
+      "source": {
+        "source": "github",
+        "repo": "speakeasy-api/speakeasy"
+      },
+      "description": "API-first SDK generation platform creating type-safe SDKs, Terraform providers, MCP servers, and CLIs from OpenAPI specifications.",
+      "category": "code_devops",
+      "tags": [
+        "api-tooling",
+        "sdk-generation",
+        "infrastructure",
+        "openapi",
+        "api-development",
+        "terraform",
+        "automation"
+      ]
+    },
+    {
+      "name": "danielscholl-claude-sdlc",
+      "source": {
+        "source": "github",
+        "repo": "danielscholl/claude-sdlc"
+      },
+      "description": "Software development lifecycle tools for Claude Code, automating processes from planning through deployment.",
+      "category": "code_devops",
+      "tags": [
+        "devops",
+        "workflow-automation",
+        "project-management",
+        "sdlc",
+        "development",
+        "lifecycle",
+        "automation",
+        "workflow"
+      ]
+    },
+    {
+      "name": "ferdousbhai-cloud-fullstack-skills",
+      "source": {
+        "source": "github",
+        "repo": "ferdousbhai/cloud-fullstack-skills"
+      },
+      "description": "Claude Code plugins for serverless Python/GPU development with Modal and full-stack React with Cloudflare integration.",
+      "category": "code_devops",
+      "tags": [
+        "serverless",
+        "cloud-deployment",
+        "fullstack-dev",
+        "modal",
+        "fullstack",
+        "cloudflare",
+        "react"
+      ]
+    },
+    {
+      "name": "nanasess-eccube-dev-agents",
+      "source": {
+        "source": "github",
+        "repo": "nanasess/eccube-dev-agents"
+      },
+      "description": "Specialized development toolkit for EC-CUBE/Symfony with AI agents, Gemini integration, GitHub automation, and Slack notifications.",
+      "category": "code_devops",
+      "tags": [
+        "framework-specific",
+        "ci-cd-integration",
+        "development-toolkit",
+        "ec-cube",
+        "symfony",
+        "agents",
+        "github",
+        "slack"
+      ]
+    },
+    {
+      "name": "ksk-incom-macinventory",
+      "source": {
+        "source": "github",
+        "repo": "ksk-incom/MacInventory"
+      },
+      "description": "Claude Code plugin that documents Mac environments comprehensively—apps, configs, settings—and generates restoration guides for hardware transitions or fresh starts.",
+      "category": "code_devops",
+      "tags": [
+        "system-documentation",
+        "backup-tools",
+        "mac-dev",
+        "mac",
+        "inventory",
+        "documentation",
+        "backup",
+        "restoration"
+      ]
+    },
+    {
+      "name": "thc1006-telecom-ops-claude-code-plugins",
+      "source": {
+        "source": "github",
+        "repo": "thc1006/telecom-ops-claude-code-plugins"
+      },
+      "description": "Claude Code plugins for telecom operations wrapping O-RAN, Nephio, and Kubernetes as tools for Intent-driven GitOps with QoS assurance.",
+      "category": "code_devops",
+      "tags": [
+        "cloud-infrastructure",
+        "telecom",
+        "kubernetes",
+        "o-ran",
+        "gitops",
+        "automation"
+      ]
+    },
+    {
+      "name": "tencentcloudbase-cloudbase-skills",
+      "source": {
+        "source": "github",
+        "repo": "tencentcloudbase/cloudbase-skills"
+      },
+      "description": "Integration skills for Tencent Cloud infrastructure and services within Claude Code workflows.",
+      "category": "code_devops",
+      "tags": [
+        "cloud-integration",
+        "infrastructure",
+        "tencent",
+        "cloudbase",
+        "tencent cloud",
+        "cloud infrastructure",
+        "integration"
+      ]
+    },
+    {
+      "name": "recoupable-setup-sandbox",
+      "source": {
+        "source": "github",
+        "repo": "recoupable/setup-sandbox"
+      },
+      "description": "Skill for configuring and initializing isolated sandbox environments for testing and development.",
+      "category": "code_devops",
+      "tags": [
+        "environment-setup",
+        "testing",
+        "development-tools",
+        "sandbox",
+        "setup",
+        "environment",
+        "development"
+      ]
+    },
+    {
+      "name": "lgbarn-trading-indicator-plugins",
+      "source": {
+        "source": "github",
+        "repo": "lgbarn/trading-indicator-plugins"
+      },
+      "description": "Marketplace for trading indicator development across Pine Script, NinjaScript, and Tradovate platforms.",
+      "category": "code_devops",
+      "tags": [
+        "trading-development",
+        "indicator-builder",
+        "market-tools",
+        "trading",
+        "indicators",
+        "pinescript",
+        "ninjascript",
+        "tradovate"
+      ]
+    },
+    {
+      "name": "the-resonance-claude-code-hetzner-vps",
+      "source": {
+        "source": "github",
+        "repo": "The-Resonance/claude-code-hetzner-vps"
+      },
+      "description": "Provision secure, Claude Code-ready Hetzner VPS instances for approximately $5/month.",
+      "category": "code_devops",
+      "tags": [
+        "cloud-infra",
+        "vps-provisioning",
+        "automation",
+        "infrastructure",
+        "hetzner",
+        "cloud-setup",
+        "deployment"
+      ]
+    },
+    {
+      "name": "webflow-webflow-skills",
+      "source": {
+        "source": "github",
+        "repo": "webflow/webflow-skills"
+      },
+      "description": "Official Webflow integration skills enabling no-code design automation and site management through Claude.",
+      "category": "code_devops",
+      "tags": [
+        "webflow",
+        "cms",
+        "no-code",
+        "design",
+        "automation",
+        "web"
+      ]
+    },
+    {
+      "name": "prefecthq-prefect-mcp-server",
+      "source": {
+        "source": "github",
+        "repo": "PrefectHQ/prefect-mcp-server"
+      },
+      "description": "MCP server integration for Prefect workflow orchestration. Enables Claude to interact with Prefect flows, deployments, and observability.",
+      "category": "code_devops",
+      "tags": [
+        "workflow-automation",
+        "orchestration",
+        "mcp",
+        "prefect",
+        "workflow",
+        "server"
+      ]
+    },
+    {
+      "name": "vercel-workflow-1",
+      "source": {
+        "source": "github",
+        "repo": "vercel/workflow"
+      },
+      "description": "AI skill for initializing and setting up Vercel workflows. Bootstrap automation projects with workflow scaffolding and configuration.",
+      "category": "code_devops",
+      "tags": [
+        "workflow-setup",
+        "initialization",
+        "automation",
+        "workflow",
+        "init",
+        "setup",
+        "scaffolding",
+        "configuration"
+      ]
+    }
+  ]
+}
